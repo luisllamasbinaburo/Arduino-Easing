@@ -1,0 +1,2 @@
+add_executable(easing_simulator main.cpp)
+target_link_libraries(easing_simulator PRIVATE easing_native)
