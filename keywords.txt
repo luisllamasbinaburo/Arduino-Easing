@@ -1,11 +1,12 @@
 #######################################
-# Syntax Coloring Map MyName
+# Syntax Coloring Map Easing
 #######################################
 
 #######################################
 # Datatypes (KEYWORD1)
 #######################################
-Easying	KEYWORD1
+Easing	KEYWORD1
+ease_mode	KEYWORD1
 
 #######################################
 # Methods and Functions (KEYWORD2)
@@ -21,3 +22,16 @@ SetMode	KEYWORD2
 #######################################
 # Constants (LITERAL1)
 #######################################
+LINEAR	LITERAL1
+EASE_IN_QUAD	LITERAL1
+EASE_OUT_QUAD	LITERAL1
+EASE_IN_OUT_QUAD	LITERAL1
+EASE_IN_CUBIC	LITERAL1
+EASE_OUT_CUBIC	LITERAL1
+EASE_IN_OUT_CUBIC	LITERAL1
+EASE_IN_QUART	LITERAL1
+EASE_OUT_QUART	LITERAL1
+EASE_IN_OUT_QUART	LITERAL1
+EASE_IN_QUINT	LITERAL1
+EASE_OUT_QUINT	LITERAL1
+EASE_IN_OUT_QUINT	LITERAL1

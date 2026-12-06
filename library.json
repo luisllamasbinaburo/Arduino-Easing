@@ -1,0 +1,12 @@
+{
+  "name": "EasyingLib",
+  "version": "1.0.1",
+  "description": "Nonblocking numeric transitions with 13 polynomial easing curves.",
+  "keywords": ["easing", "interpolation", "animation", "transition"],
+  "repository": {"type": "git", "url": "https://github.com/luisllamasbinaburo/Arduino-Easing.git"},
+  "authors": [{"name": "Luis Llamas", "url": "https://www.luisllamas.es"}],
+  "license": "Apache-2.0",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "headers": "EasingLib.h"
+}
