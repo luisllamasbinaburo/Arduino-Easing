@@ -27,8 +27,9 @@ With a single-configuration generator on Linux or macOS:
 `modes.csv` contains 101 samples for each of the 13 modes over a one-second
 transition from zero to one. `retargeting.csv` records cubic transitions with
 destination changes at 0.6 and 1.5 seconds. The curves are generated from these
-same samples. CI regenerates the files in a temporary directory, compares SVGs
-exactly, and checks CSV sample values with an absolute tolerance of 0.0001.
+same samples. CI regenerates the files in a temporary directory and compares SVG
+structure, text and styles exactly. Path coordinates may differ by at most
+0.001 pixel, compared as exact decimals. CSV values use an absolute tolerance of 0.0001.
 MSVC and GCC can differ in the last decimal places of `float` arithmetic.
 Headers, file names, row counts, column counts and finite values are checked too.
 

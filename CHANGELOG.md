@@ -11,7 +11,7 @@
 - Fix and expand board-only Serial Plotter examples.
 - Add native regression tests, reproducible SVG/CSV plots, CI and PlatformIO metadata.
 - Document timing, retargeting and numeric limits while retaining the historical EasyingLib registry name.
-- Check regenerated CSV samples numerically across compilers while keeping exact SVG comparisons.
+- Check regenerated samples and subpixel geometry numerically across compilers while keeping SVG structure, text and styles exact.
 
 ## 1.0.0
 
