@@ -12,8 +12,9 @@ jobs:
       - run: ctest --test-dir build --output-on-failure
       - name: Check reproducible plots
         run: |
-          ./build/tools/simulator/easing_simulator docs/images
-          git diff --exit-code -- docs/images
+          mkdir -p build/generated-images
+          ./build/tools/simulator/easing_simulator build/generated-images
+          python3 tools/simulator/check_assets.py docs/images build/generated-images
   arduino:
     runs-on: ubuntu-latest
     strategy:

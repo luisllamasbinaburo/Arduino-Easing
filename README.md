@@ -219,7 +219,9 @@ immediate initialization, zero duration, both duration setters, clock rollover
 and legacy API compatibility.
 
 The [simulator README](tools/simulator/README.md) explains how to regenerate the
-SVGs and CSVs. CI also checks that regeneration leaves the assets unchanged.
+SVGs and CSVs. CI compares generated SVGs exactly and CSV samples with an absolute
+tolerance of 0.0001. This allows the final decimal places of native `float`
+arithmetic to differ between compilers while checking the actual plotted results.
 
 With `arduino-cli` and an installed core, compile any example from the root:
 
